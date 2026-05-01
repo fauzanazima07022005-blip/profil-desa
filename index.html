@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website resmi Gampong Teupin Raya, Kecamatan Glumpang Tiga, Kabupaten Pidie, Aceh." />
+  <title>Gampong Teupin Raya – Kec. Glumpang Tiga, Pidie, Aceh</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+</head>
+<body>
+
+<!-- ═══════ NAVBAR ═══════ -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <div class="logo-emblem">🌿</div>
+      <div class="logo-text">
+        <span class="logo-title">Teupin Raya</span>
+        <span class="logo-sub">Glumpang Tiga · Pidie · Aceh</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home"    class="nav-link active">Beranda</a>
+      <a href="#profil"  class="nav-link">Profil</a>
+      <a href="#layanan" class="nav-link">Layanan</a>
+      <a href="#berita"  class="nav-link">Berita</a>
+      <a href="#galeri"  class="nav-link">Galeri</a>
+      <a href="#kontak"  class="nav-link">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Ganti tema">
+        <i data-lucide="sun"  class="icon-sun"></i>
+        <i data-lucide="moon" class="icon-moon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?w=1800&q=85"
+         alt="Pemandangan Gampong" class="hero-img" />
+    <div class="hero-overlay"></div>
+  </div>
+
+  <!-- Floating particles canvas -->
+  <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+  <div class="hero-content">
+    <div class="hero-badge anim-up" style="animation-delay:.1s">
+      <span class="badge-pulse"></span> Kabupaten Pidie · Provinsi Aceh
+    </div>
+    <h1 class="hero-title anim-up" style="animation-delay:.25s">
+      Gampong<br />
+      <span class="hero-accent" id="heroTyping">Teupin Raya</span>
+    </h1>
+    <p class="hero-desc anim-up" style="animation-delay:.4s">
+      Selamat datang di portal resmi Gampong Teupin Raya. Temukan layanan administrasi,
+      berita terkini, dan informasi lengkap desa kami dalam satu tempat.
+    </p>
+    <div class="hero-btns anim-up" style="animation-delay:.55s">
+      <a href="#layanan" class="btn btn-primary">
+        <i data-lucide="layout-grid"></i> Layanan Desa
+      </a>
+      <a href="#profil" class="btn btn-glass">
+        <i data-lucide="book-open"></i> Profil Desa
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item">
+      <span class="stat-num" data-target="1240" data-suffix="">1.240</span>
+      <span class="stat-label">Jiwa</span>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="312" data-suffix="">312</span>
+      <span class="stat-label">Kepala Keluarga</span>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="4" data-suffix="">4</span>
+      <span class="stat-label">Dusun</span>
+    </div>
+    <div class="stat-div"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="2.5" data-suffix=" km²" data-float="true">2.5 km²</span>
+      <span class="stat-label">Luas Wilayah</span>
+    </div>
+  </div>
+
+  <a href="#sambutan" class="scroll-cue" aria-label="Scroll ke bawah">
+    <div class="scroll-dot"></div>
+  </a>
+</section>
+
+<!-- ═══════ SAMBUTAN ═══════ -->
+<section class="sambutan" id="sambutan">
+  <div class="container">
+    <div class="sambutan-grid">
+
+      <div class="sambutan-img-wrap animate-on-scroll">
+        <div class="img-frame">
+          <!-- Ganti dengan foto Keuchik asli -->
+          <img src="foto/keuchik.jpeg"
+               alt="Keuchik Gampong Teupin Raya" />
+        </div>
+        <div class="sambutan-badge-float">
+          <i data-lucide="award"></i> Keuchik Gampong
+        </div>
+        <div class="deco-ring"></div>
+      </div>
+
+      <div class="sambutan-body animate-on-scroll" style="transition-delay:.15s">
+        <div class="section-tag">Sambutan Kepala Desa</div>
+        <h2 class="section-title">Assalamu'alaikum<br />Warahmatullahi Wabarakatuh</h2>
+        <p>Dengan memanjatkan puji syukur ke hadirat Allah SWT, kami menyambut Anda di portal
+           resmi Gampong Teupin Raya. Melalui website ini, kami berharap dapat meningkatkan
+           pelayanan informasi kepada seluruh warga dan masyarakat luas.</p>
+        <p>Kami berkomitmen untuk terus meningkatkan kesejahteraan masyarakat, membangun
+           infrastruktur yang baik, serta menjaga nilai-nilai budaya Aceh yang luhur demi
+           kemajuan gampong tercinta kita bersama.</p>
+        <p>Mari bersama kita wujudkan Gampong Teupin Raya yang mandiri, damai, dan sejahtera
+           berdasarkan nilai-nilai Islami.</p>
+        <div class="sig-block">
+          <div class="sig-avatar">AI</div>
+          <div>
+            <strong>Fauzan Azima</strong>
+            <span>Keuchik Gampong Teupin Raya</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ PROFIL ═══════ -->
+<section class="profil" id="profil">
+  <div class="container">
+
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Tentang Kami</div>
+      <h2 class="section-title">Profil Gampong Teupin Raya</h2>
+      <p class="section-desc">Mengenal sejarah, visi misi, dan struktur pemerintahan gampong kami.</p>
+    </div>
+
+    <div class="tab-nav animate-on-scroll">
+      <button class="tab-btn active" data-tab="sejarah">
+        <i data-lucide="book-open"></i> Sejarah
+      </button>
+      <button class="tab-btn" data-tab="visi">
+        <i data-lucide="target"></i> Visi &amp; Misi
+      </button>
+      <button class="tab-btn" data-tab="struktur">
+        <i data-lucide="network"></i> Struktur Organisasi
+      </button>
+    </div>
+
+    <!-- TAB: Sejarah -->
+    <div class="tab-content active" id="tab-sejarah">
+      <div class="sejarah-grid">
+
+        <div class="sejarah-text animate-on-scroll">
+          <h3>Sejarah Gampong Teupin Raya</h3>
+          <p>Gampong Teupin Raya terletak di Kecamatan Glumpang Tiga, Kabupaten Pidie, Provinsi Aceh.
+             Nama <em>"Teupin Raya"</em> berasal dari bahasa Aceh yang berarti <em>"tepian yang besar"</em>,
+             merujuk pada lokasinya di tepi aliran sungai yang luas dan subur.</p>
+          <p>Gampong ini telah berdiri sejak ratusan tahun lalu dan menjadi bagian penting dari
+             peradaban masyarakat Aceh di kawasan Pidie. Letaknya yang strategis menjadikan gampong
+             ini sebagai pusat pertanian padi dan perdagangan di wilayah kecamatan.</p>
+          <p>Setelah melewati masa konflik bersenjata dan rehabilitasi pasca-bencana, Gampong Teupin
+             Raya terus bangkit menjadi gampong yang mandiri dan sejahtera.</p>
+
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+              <div class="tl-body"><strong>± 1850</strong><p>Pembentukan awal gampong oleh para pendiri</p></div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+              <div class="tl-body"><strong>1945</strong><p>Warga gampong turut berjuang dalam kemerdekaan RI</p></div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-left"><div class="tl-dot"></div><div class="tl-line"></div></div>
+              <div class="tl-body"><strong>2005</strong><p>Rekonstruksi pasca konflik dan tsunami Aceh</p></div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-left"><div class="tl-dot active-dot"></div></div>
+              <div class="tl-body"><strong>2024 – Sekarang</strong><p>Berkembang pesat dengan program Dana Desa &amp; pembangunan berkelanjutan</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sejarah-visual animate-on-scroll" style="transition-delay:.2s">
+          <div class="sj-img-wrap">
+            <img src="foto/sejarah.jpeg"
+                 alt="Pemandangan Gampong" />
+          </div>
+          <div class="sj-float-card">
+            <div class="sfc-icon"><i data-lucide="map-pin"></i></div>
+            <div><strong>Kec. Glumpang Tiga</strong><span>Kabupaten Pidie, Aceh</span></div>
+          </div>
+          <div class="sj-mini-stats">
+            <div class="ms-card"><span class="ms-n">±175</span><span class="ms-l">Tahun Berdiri</span></div>
+            <div class="ms-card"><span class="ms-n">4</span><span class="ms-l">Dusun</span></div>
+            <div class="ms-card"><span class="ms-n">100%</span><span class="ms-l">Muslim</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- TAB: Visi Misi -->
+    <div class="tab-content" id="tab-visi">
+      <div class="visi-grid animate-on-scroll">
+        <div class="visi-card">
+          <div class="vm-icon"><i data-lucide="eye"></i></div>
+          <h3>Visi</h3>
+          <blockquote>
+            "Terwujudnya Gampong Teupin Raya yang Mandiri, Sejahtera, dan Berbudaya
+            Berdasarkan Nilai-Nilai Islami"
+          </blockquote>
+        </div>
+        <div class="misi-card">
+          <div class="vm-icon"><i data-lucide="list-checks"></i></div>
+          <h3>Misi</h3>
+          <ol class="misi-ol">
+            <li>Meningkatkan kualitas SDM melalui pendidikan dan pelatihan keterampilan.</li>
+            <li>Mengembangkan potensi ekonomi lokal berbasis pertanian, perikanan, dan UMKM.</li>
+            <li>Meningkatkan sarana dan prasarana infrastruktur gampong secara merata.</li>
+            <li>Memperkuat tata kelola pemerintahan yang transparan dan akuntabel.</li>
+            <li>Melestarikan nilai-nilai budaya dan kearifan lokal Aceh.</li>
+            <li>Meningkatkan kualitas lingkungan hidup yang bersih dan sehat.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB: Struktur Organisasi -->
+    <div class="tab-content" id="tab-struktur">
+      <div class="org-scroll animate-on-scroll">
+        <div class="org-chart">
+
+          <!-- L1: Keuchik -->
+          <div class="org-row">
+            <div class="org-node org-primary">
+              <div class="org-ava ava-lg">AI</div>
+              <strong>Anwar Ibrahim</strong>
+              <span>Keuchik</span>
+            </div>
+          </div>
+
+          <div class="org-vline"></div>
+          <div class="org-hline hline-3"></div>
+
+          <!-- L2 -->
+          <div class="org-row org-row-3">
+            <div class="org-col">
+              <div class="org-vline s"></div>
+              <div class="org-node">
+                <div class="org-ava">MR</div>
+                <strong>M. Ridwan</strong>
+                <span>Sekretaris Gampong</span>
+              </div>
+            </div>
+            <div class="org-col">
+              <div class="org-vline s"></div>
+              <div class="org-node">
+                <div class="org-ava">SR</div>
+                <strong>Siti Rahmah</strong>
+                <span>Bendahara</span>
+              </div>
+            </div>
+            <div class="org-col">
+              <div class="org-vline s"></div>
+              <div class="org-node">
+                <div class="org-ava">FZ</div>
+                <strong>Fadli Zulkarnain</strong>
+                <span>Ketua Tuha Peut</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="org-vline"></div>
+          <div class="org-hline hline-4"></div>
+
+          <!-- L3: Kadus -->
+          <div class="org-row org-row-4">
+            <div class="org-col">
+              <div class="org-vline s"></div>
+              <div class="org-node org-sm">
+                <div class="org-ava sm">IK</div>
+                <strong>Ibrahim Karim</strong>
+                <span>Kadus I</span>
+              </div>
+            </div>
+            <div class="org-col">
+              <div class="org-vline s"></div>
+              <div class="org-node org-sm">
+                <div class="org-ava sm">YS</div>
+                <strong>Yusuf Salim</strong>
+                <span>Kadus II</span>
+              </div>
+            </div>
+            <div class="org-col">
+              <div class="org-vline s"></div>
+              <div class="org-node org-sm">
+                <div class="org-ava sm">NF</div>
+                <strong>Nurfadilah B.</strong>
+                <span>Kadus III</span>
+              </div>
+            </div>
+            <div class="org-col">
+              <div class="org-vline s"></div>
+              <div class="org-node org-sm">
+                <div class="org-ava sm">HM</div>
+                <strong>Hasanuddin M.</strong>
+                <span>Kadus IV</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ LAYANAN ═══════ -->
+<section class="layanan" id="layanan">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Pelayanan Publik</div>
+      <h2 class="section-title">Layanan Gampong</h2>
+      <p class="section-desc">Berbagai layanan administrasi untuk memudahkan warga mengurus keperluan dokumen kependudukan.</p>
+    </div>
+
+    <div class="layanan-grid">
+
+      <div class="layanan-card animate-on-scroll" style="transition-delay:.00s">
+        <div class="lc-icon ic-green"><i data-lucide="credit-card"></i></div>
+        <h3>KTP</h3>
+        <p>Pembuatan &amp; perpanjangan Kartu Tanda Penduduk untuk warga gampong.</p>
+        <ul class="lc-syarat">
+          <li><i data-lucide="check-circle"></i> Fotokopi KK</li>
+          <li><i data-lucide="check-circle"></i> Pas foto 3×4 (2 lembar)</li>
+          <li><i data-lucide="check-circle"></i> Surat pengantar dusun</li>
+        </ul>
+        <div class="lc-footer">
+          <span class="lc-waktu"><i data-lucide="clock-3"></i> 1–3 Hari</span>
+          <span class="lc-gratis">GRATIS</span>
+        </div>
+      </div>
+
+      <div class="layanan-card animate-on-scroll" style="transition-delay:.08s">
+        <div class="lc-icon ic-blue"><i data-lucide="users"></i></div>
+        <h3>Kartu Keluarga</h3>
+        <p>Pembuatan, perubahan data, dan pencetakan ulang Kartu Keluarga.</p>
+        <ul class="lc-syarat">
+          <li><i data-lucide="check-circle"></i> KTP kepala keluarga</li>
+          <li><i data-lucide="check-circle"></i> Surat nikah / akte kelahiran</li>
+          <li><i data-lucide="check-circle"></i> KK lama (jika ada)</li>
+        </ul>
+        <div class="lc-footer">
+          <span class="lc-waktu"><i data-lucide="clock-3"></i> 3–7 Hari</span>
+          <span class="lc-gratis">GRATIS</span>
+        </div>
+      </div>
+
+      <div class="layanan-card animate-on-scroll" style="transition-delay:.16s">
+        <div class="lc-icon ic-amber"><i data-lucide="home"></i></div>
+        <h3>Surat Domisili</h3>
+        <p>Keterangan tempat tinggal resmi untuk berbagai keperluan administrasi.</p>
+        <ul class="lc-syarat">
+          <li><i data-lucide="check-circle"></i> Fotokopi KTP</li>
+          <li><i data-lucide="check-circle"></i> Fotokopi KK</li>
+          <li><i data-lucide="check-circle"></i> Surat pengantar dusun</li>
+        </ul>
+        <div class="lc-footer">
+          <span class="lc-waktu"><i data-lucide="clock-3"></i> 1 Hari</span>
+          <span class="lc-gratis">GRATIS</span>
+        </div>
+      </div>
+
+      <div class="layanan-card animate-on-scroll" style="transition-delay:.24s">
+        <div class="lc-icon ic-purple"><i data-lucide="baby"></i></div>
+        <h3>Akta Kelahiran</h3>
+        <p>Surat keterangan lahir sebagai syarat pembuatan akta di Dukcapil.</p>
+        <ul class="lc-syarat">
+          <li><i data-lucide="check-circle"></i> Surat lahir bidan/RS</li>
+          <li><i data-lucide="check-circle"></i> KTP &amp; KK orang tua</li>
+          <li><i data-lucide="check-circle"></i> Buku nikah orang tua</li>
+        </ul>
+        <div class="lc-footer">
+          <span class="lc-waktu"><i data-lucide="clock-3"></i> 1 Hari</span>
+          <span class="lc-gratis">GRATIS</span>
+        </div>
+      </div>
+
+      <div class="layanan-card animate-on-scroll" style="transition-delay:.32s">
+        <div class="lc-icon ic-red"><i data-lucide="file-text"></i></div>
+        <h3>Surat Tidak Mampu</h3>
+        <p>Surat resmi kondisi ekonomi warga untuk bantuan sosial dan beasiswa.</p>
+        <ul class="lc-syarat">
+          <li><i data-lucide="check-circle"></i> Fotokopi KTP &amp; KK</li>
+          <li><i data-lucide="check-circle"></i> Surat permohonan</li>
+          <li><i data-lucide="check-circle"></i> Verifikasi perangkat dusun</li>
+        </ul>
+        <div class="lc-footer">
+          <span class="lc-waktu"><i data-lucide="clock-3"></i> 1 Hari</span>
+          <span class="lc-gratis">GRATIS</span>
+        </div>
+      </div>
+
+      <div class="layanan-card animate-on-scroll" style="transition-delay:.40s">
+        <div class="lc-icon ic-cyan"><i data-lucide="map"></i></div>
+        <h3>Surat Keterangan Tanah</h3>
+        <p>Surat kepemilikan &amp; penguasaan lahan untuk jual beli dan administrasi.</p>
+        <ul class="lc-syarat">
+          <li><i data-lucide="check-circle"></i> KTP pemohon</li>
+          <li><i data-lucide="check-circle"></i> Bukti kepemilikan tanah</li>
+          <li><i data-lucide="check-circle"></i> Saksi dusun setempat</li>
+        </ul>
+        <div class="lc-footer">
+          <span class="lc-waktu"><i data-lucide="clock-3"></i> 2–3 Hari</span>
+          <span class="lc-gratis">GRATIS</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="layanan-note animate-on-scroll">
+      <i data-lucide="info"></i>
+      <p><strong>Jam Pelayanan:</strong> Senin – Jumat, 08.00 – 16.00 WIB &nbsp;|&nbsp;
+         Semua layanan <strong>GRATIS</strong>. Pastikan persyaratan lengkap sebelum datang.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ BERITA ═══════ -->
+<section class="berita" id="berita">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Informasi Terkini</div>
+      <h2 class="section-title">Berita Gampong</h2>
+      <p class="section-desc">Ikuti perkembangan terbaru kegiatan dan program pembangunan Gampong Teupin Raya.</p>
+    </div>
+
+    <!-- Featured -->
+    <div class="berita-featured animate-on-scroll">
+      <div class="bf-img">
+        <img src="foto/pembuatan-jalan.jpeg"
+             alt="Pembangunan Drainase" />
+        <span class="b-kat">Pembangunan</span>
+      </div>
+      <div class="bf-body">
+        <div class="b-meta">
+          <span><i data-lucide="calendar"></i> 20 April 2025</span>
+          <span><i data-lucide="user"></i> Admin Gampong</span>
+          <span><i data-lucide="eye"></i> 342 Dibaca</span>
+        </div>
+        <h3>Pembangunan Drainase 500 Meter Dimulai di Dusun II Gampong Teupin Raya</h3>
+        <p>Pemerintah Gampong Teupin Raya resmi memulai proyek pembangunan drainase di Dusun II
+           sepanjang 500 meter menggunakan Dana Desa Tahun Anggaran 2025. Proyek ini diharapkan
+           mengatasi masalah banjir yang kerap terjadi saat musim hujan dan meningkatkan kualitas
+           lingkungan permukiman warga...</p>
+        <a href="#" class="btn btn-primary btn-sm">Baca Selengkapnya <i data-lucide="arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Berita grid -->
+    <div class="berita-grid">
+
+      <article class="berita-card animate-on-scroll" style="transition-delay:.00s">
+        <div class="bc-img">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&q=80" alt="Posyandu" loading="lazy"/>
+          <span class="b-kat">Kesehatan</span>
+        </div>
+        <div class="bc-body">
+          <div class="b-meta sm"><i data-lucide="calendar"></i> 15 April 2025</div>
+          <h4>Posyandu Bulan April: 125 Balita Dapatkan Imunisasi Lengkap</h4>
+          <p>Kegiatan Posyandu rutin bulan April dihadiri 125 balita warga gampong dan berjalan lancar...</p>
+          <a href="#" class="read-more">Selengkapnya <i data-lucide="arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="berita-card animate-on-scroll" style="transition-delay:.10s">
+        <div class="bc-img">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500&q=80" alt="Panen" loading="lazy"/>
+          <span class="b-kat">Pertanian</span>
+        </div>
+        <div class="bc-body">
+          <div class="b-meta sm"><i data-lucide="calendar"></i> 10 April 2025</div>
+          <h4>Kelompok Tani "Meugoe Jaya" Sukses Panen Raya Perdana 2025</h4>
+          <p>Kelompok tani binaan gampong meraih hasil panen memuaskan pada musim tanam perdana 2025...</p>
+          <a href="#" class="read-more">Selengkapnya <i data-lucide="arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="berita-card animate-on-scroll" style="transition-delay:.20s">
+        <div class="bc-img">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=500&q=80" alt="Musrenbang" loading="lazy"/>
+          <span class="b-kat">Pemerintahan</span>
+        </div>
+        <div class="bc-body">
+          <div class="b-meta sm"><i data-lucide="calendar"></i> 5 April 2025</div>
+          <h4>Musrenbang 2025: Prioritaskan Pendidikan dan Kesehatan Warga</h4>
+          <p>Musyawarah Rencana Pembangunan Gampong menetapkan pendidikan &amp; kesehatan sebagai prioritas...</p>
+          <a href="#" class="read-more">Selengkapnya <i data-lucide="arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="berita-card animate-on-scroll" style="transition-delay:.30s">
+        <div class="bc-img">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500&q=80" alt="Budaya" loading="lazy"/>
+          <span class="b-kat">Budaya</span>
+        </div>
+        <div class="bc-body">
+          <div class="b-meta sm"><i data-lucide="calendar"></i> 28 Maret 2025</div>
+          <h4>Tim Gampong Raih Juara II Tari Saman di Festival Kecamatan</h4>
+          <p>Tim kesenian gampong membawa pulang piala dari kompetisi Tari Saman tingkat kecamatan...</p>
+          <a href="#" class="read-more">Selengkapnya <i data-lucide="arrow-right"></i></a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="text-center animate-on-scroll">
+      <a href="#" class="btn btn-outline">Lihat Semua Berita <i data-lucide="arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ GALERI ═══════ -->
+<section class="galeri" id="galeri">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Dokumentasi</div>
+      <h2 class="section-title">Galeri Foto</h2>
+      <p class="section-desc">Momen berharga kegiatan dan pembangunan Gampong Teupin Raya.</p>
+    </div>
+
+    <div class="galeri-filter animate-on-scroll">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="kegiatan">Kegiatan</button>
+      <button class="filter-btn" data-filter="pembangunan">Pembangunan</button>
+      <button class="filter-btn" data-filter="budaya">Budaya</button>
+      <button class="filter-btn" data-filter="alam">Alam</button>
+    </div>
+
+    <div class="galeri-grid" id="galeriGrid">
+      <div class="g-item" data-cat="kegiatan">
+        <img src="foto/gotong-royong.jpeg" alt="Gotong Royong" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Gotong Royong Desa</span></div>
+      </div>
+      <div class="g-item g-wide" data-cat="pembangunan">
+        <img src="foto/pembuatan-jalan.jpeg" alt="Pembangunan" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Pembangunan Jalan Gampong</span></div>
+      </div>
+      <div class="g-item" data-cat="budaya">
+        <img src="foto/festifal-aceh.jpeg" alt="Budaya" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Festival Budaya Aceh</span></div>
+      </div>
+      <div class="g-item g-tall" data-cat="alam">
+        <img src="foto/sawah.jpeg" alt="Sawah" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Sawah Gampong</span></div>
+      </div>
+      <div class="g-item" data-cat="kegiatan">
+        <img src="foto/posyandu.jpeg" alt="Posyandu" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Kegiatan Posyandu</span></div>
+      </div>
+      <div class="g-item" data-cat="pembangunan">
+        <img src="foto/mesjid.jpeg" alt="Meunasah" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Meunasah Gampong</span></div>
+      </div>
+      <div class="g-item" data-cat="alam">
+        <img src="foto/pemandangan.jpeg" alt="Alam" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Keindahan Alam Pidie</span></div>
+      </div>
+      <div class="g-item" data-cat="budaya">
+        <img src="foto/seni-aceh.jpeg" alt="Kesenian" loading="lazy"/>
+        <div class="g-ov"><i data-lucide="zoom-in"></i><span>Kesenian Tradisional</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lightboxClose" aria-label="Tutup"><i data-lucide="x"></i></button>
+    <div class="lb-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ KONTAK ═══════ -->
+<section class="kontak" id="kontak">
+  <div class="container">
+    <div class="section-header animate-on-scroll">
+      <div class="section-tag">Hubungi Kami</div>
+      <h2 class="section-title">Kontak Gampong</h2>
+      <p class="section-desc">Ada pertanyaan atau keperluan? Silakan hubungi kami.</p>
+    </div>
+
+    <div class="kontak-grid">
+
+      <div class="kontak-info animate-on-scroll">
+        <div class="ki-item">
+          <div class="ki-ico"><i data-lucide="map-pin"></i></div>
+          <div><strong>Alamat</strong>
+            <p>Gampong Teupin Raya, Kecamatan Glumpang Tiga,<br/>Kabupaten Pidie, Aceh – 24171</p>
+          </div>
+        </div>
+        <div class="ki-item">
+          <div class="ki-ico"><i data-lucide="phone"></i></div>
+          <div><strong>Telepon / WhatsApp</strong>
+            <p><a href="tel:+6282281276704">+62 822-8127-6704</a></p>
+          </div>
+        </div>
+        <div class="ki-item">
+          <div class="ki-ico"><i data-lucide="mail"></i></div>
+          <div><strong>Email</strong>
+            <p><a href="mailto:fauzanazima07022005@gmail.com">fauzanazima07022005@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="ki-item">
+          <div class="ki-ico"><i data-lucide="clock"></i></div>
+          <div><strong>Jam Pelayanan</strong>
+            <p>Senin – Jumat: 08.00 – 16.00 WIB<br/>Sabtu – Minggu: Tutup</p>
+          </div>
+        </div>
+        <div class="maps-wrap">
+          <iframe src="https://maps.google.com/maps?q=Glumpang+Tiga,+Pidie,+Aceh&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="230" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Peta Lokasi Gampong Teupin Raya"></iframe>
+        </div>
+      </div>
+
+      <div class="kontak-form animate-on-scroll" style="transition-delay:.15s">
+        <h3>Kirim Pesan ke Kami</h3>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap <span class="req">*</span></label>
+            <input type="text" id="nama" placeholder="Nama lengkap Anda" autocomplete="name"/>
+            <span class="ferr" id="errNama"></span>
+          </div>
+          <div class="form-group">
+            <label for="telepon">No. Telepon</label>
+            <input type="tel" id="telepon" placeholder="08**********" autocomplete="tel"/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email <span class="req">*</span></label>
+          <input type="email" id="email" placeholder="email@contoh.com" autocomplete="email"/>
+          <span class="ferr" id="errEmail"></span>
+        </div>
+        <div class="form-group">
+          <label for="subjek">Subjek <span class="req">*</span></label>
+          <input type="text" id="subjek" placeholder="Perihal pesan Anda"/>
+          <span class="ferr" id="errSubjek"></span>
+        </div>
+        <div class="form-group">
+          <label for="pesan">Pesan <span class="req">*</span></label>
+          <textarea id="pesan" rows="5" placeholder="Tulis pesan Anda di sini..."></textarea>
+          <span class="ferr" id="errPesan"></span>
+        </div>
+        <button class="btn btn-primary btn-full" id="submitBtn" onclick="handleSubmit()">
+          <i data-lucide="send"></i>
+          <span id="btnText">Kirim Pesan</span>
+        </button>
+        <div class="form-success" id="formSuccess">
+          <i data-lucide="check-circle"></i>
+          Pesan berhasil dikirim! Kami akan menghubungi Anda segera.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer class="footer">
+  <div class="footer-wave"><svg viewBox="0 0 1440 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,35 C400,70 1040,0 1440,35 L1440,0 L0,0 Z" fill="currentColor"/>
+  </svg></div>
+
+  <div class="footer-body">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:14px">
+          <div class="logo-emblem lt">🌿</div>
+          <div class="logo-text">
+            <span class="logo-title lt">Teupin Raya</span>
+            <span class="logo-sub lt">Glumpang Tiga · Pidie · Aceh</span>
+          </div>
+        </div>
+        <p>Portal resmi Gampong Teupin Raya. Melayani dengan ikhlas, membangun dengan amanah untuk kemajuan bersama.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#home">Beranda</a></li>
+          <li><a href="#profil">Profil Desa</a></li>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#berita">Berita</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Layanan Desa</h4>
+        <ul>
+          <li><a href="#">KTP &amp; KK</a></li>
+          <li><a href="#">Surat Domisili</a></li>
+          <li><a href="#">Akta Kelahiran</a></li>
+          <li><a href="#">SKTM</a></li>
+          <li><a href="#">Surat Tanah</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontak Kami</h4>
+        <p class="fc-p"><i data-lucide="map-pin"></i> Kec. Glumpang Tiga, Pidie, Aceh</p>
+        <p class="fc-p"><i data-lucide="phone"></i> +62 852-6012-3456</p>
+        <p class="fc-p"><i data-lucide="mail"></i> gampong.teupinraya@gmail.com</p>
+        <p class="fc-p"><i data-lucide="clock"></i> Senin–Jumat, 08.00–16.00 WIB</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-btm-inner">
+      <p>© 2025 Gampong Teupin Raya, Kecamatan Glumpang Tiga, Kabupaten Pidie, Aceh. Hak Cipta Dilindungi.</p>
+      <p>Dibuat dengan <span style="color:#86efac">❤</span> untuk kemajuan gampong</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+  <i data-lucide="arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
